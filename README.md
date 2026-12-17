@@ -25,11 +25,11 @@ I bring **5 years of experience** designing, securing, and scaling cloud infrast
 </p>
 
 #### Core Expertise:
-- **Cloud Platforms**: AWS, Oracle Cloud Infrastructure (multi-cloud and hybrid)
-- **Infrastructure as Code**: Terraform, Cloud Formation, Ansible, Helm
-- **CI/CD Automation**: GitHub Actions, Jenkins, GitLab CI, ArgoCD, Kubernetes
-- **Observability**: Prometheus, Grafana, SolarWinds, Datadog, Elastic Search, Logging, Kibana
-- **Security & Compliance**: DevSecOps, SonarQube
+- **Cloud Platforms**: AWS, Azure, Oracle Cloud Infrastructure (multi-cloud and hybrid)
+- **Infrastructure as Code**: Terraform, CloudFormation, Ansible, Helm
+- **CI/CD Automation**: GitHub Actions, Tekton, Jenkins, GitLab CI, ArgoCD, Kubernetes
+- **Observability**: Prometheus, Grafana, Loki, SolarWinds, Datadog, Elasticsearch, Logging, Kibana
+- **Security & Compliance**: DevSecOps, SonarQube, Vault, Anchor
 
 
 
